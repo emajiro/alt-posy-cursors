@@ -14,5 +14,4 @@ Really liked the cursors by [Michiel de Boer](https://www.michieldb.nl/other/cur
 
 ---
 
-\
-This work and the original work are licensed under <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a><img src="https://mirrors.creativecommons.org/presskit/icons/cc.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"><img src="https://mirrors.creativecommons.org/presskit/icons/by.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"><img src="https://mirrors.creativecommons.org/presskit/icons/nc.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;">
+This work and the original work are licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)
